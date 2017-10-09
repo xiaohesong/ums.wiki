@@ -33,7 +33,7 @@ npm start
 
 - [react-router-dom](https://github.com/xiaohesong/ums/wiki/react-router-dom)
 
-- [redux](https://github.com/xiaohesong/ums/wiki/Redux%E4%BD%BF%E7%94%A8%E6%80%BB%E7%BB%93
+- [redux](https://github.com/xiaohesong/ums/wiki/Redux%E4%BD%BF%E7%94%A8%E6%80%BB%E7%BB%93)
 
 - [Upgrade create-react-app 0.9.x=> 1.0.0](https://github.com/xiaohesong/ums/wiki/Upgrade-Create-react-app)
 
