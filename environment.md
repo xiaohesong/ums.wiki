@@ -12,5 +12,8 @@
   `npm`: `node`的包管理工具
 
   `nvm`: `node`的版本管理工具
+  
+  Ps: `node`安装之后即存在.
 
+ 
 - [yarn](https://yarnpkg.com/lang/en/docs/install/#linux-tab)
