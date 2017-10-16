@@ -37,6 +37,8 @@ npm start
 
 - [Upgrade create-react-app 0.9.x=> 1.0.0](https://github.com/xiaohesong/ums/wiki/Upgrade-Create-react-app)
 
+- [React封装Fetch获取Api, 父组件与子组件的通讯](https://github.com/xiaohesong/ums/wiki/React%E5%B0%81%E8%A3%85Fetch%E8%8E%B7%E5%8F%96Api,-%E7%88%B6%E7%BB%84%E4%BB%B6%E4%B8%8E%E5%AD%90%E7%BB%84%E4%BB%B6%E7%9A%84%E9%80%9A%E8%AE%AF)
+
 ## Components
 
 - [components desc](https://github.com/xiaohesong/ums/wiki/Components)
