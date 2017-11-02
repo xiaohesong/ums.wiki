@@ -189,5 +189,9 @@ export default connect(
   mapDispatchToProps
 )(Company)
 ```
-
 这样就可以使用啦
+
+action里的函数返回不是type,纠结症容易范, 想干掉.[想像这样的纯净](https://github.com/anhuiliujun/todo-react/blob/master/src/actions/index.js)
+
+[功能完成参考](https://github.com/brickspert/blog/issues/1#redux)
+[类似的手法](http://www.thegreatcodeadventure.com/react-redux-tutorial-part-iii-async-redux/)
