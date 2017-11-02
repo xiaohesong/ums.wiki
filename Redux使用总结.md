@@ -92,11 +92,10 @@ export const QUERY_USERS_SUCCESS = "QUERY_USERS_SUCCESS"
 3. 创建 reducers相关
 ```es6
 // src/reducers/users.js
-import SkioFetch from '../tools/SkioFetch'
 import {QUERY_USERS_SUCCESS} from "../constants/users/ActionTypes";
 
 const initState = {
-  cities: []
+  users: []
 }
 
 export default function users(state = initState, action) {
