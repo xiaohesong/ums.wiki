@@ -6,7 +6,7 @@
 
 - [redux相关异步插件介绍](http://www.10tiao.com/html/184/201704/2247485137/1.html)
 
-- [抛弃thunk,拥抱saga](https://zhuanlan.zhihu.com/p/22405838) -- (https://hackernoon.com/moving-api-requests-to-redux-saga-21780f49cbc8)
+- [抛弃thunk,拥抱saga](https://zhuanlan.zhihu.com/p/22405838) -- [medium thunk vs saga](https://hackernoon.com/moving-api-requests-to-redux-saga-21780f49cbc8)
 
 - [react-redux获取用户消息](#react-redux)
 
