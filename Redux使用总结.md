@@ -4,6 +4,8 @@
 
 - [也许你并不需要使用redux,需要进行权衡与评估](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
 
+- [redux相关异步插件介绍](http://www.10tiao.com/html/184/201704/2247485137/1.html)
+
 - [react-redux获取用户消息](#react-redux)
 
 ### react-redux
