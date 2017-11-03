@@ -6,6 +6,8 @@
 
 - [redux相关异步插件介绍](http://www.10tiao.com/html/184/201704/2247485137/1.html)
 
+- [抛弃thunk,拥抱saga](https://zhuanlan.zhihu.com/p/22405838) -- (https://hackernoon.com/moving-api-requests-to-redux-saga-21780f49cbc8)
+
 - [react-redux获取用户消息](#react-redux)
 
 ### react-redux
@@ -195,7 +197,8 @@ export default connect(
 
 action里的函数返回不是type,纠结症容易范, 想干掉.[想像这样的纯净](https://github.com/anhuiliujun/todo-react/blob/master/src/actions/index.js)
 
-所以想尝试换一个.打算使用[redux-saga](https://hackernoon.com/moving-api-requests-to-redux-saga-21780f49cbc8)
+所以想尝试换一个.打算使用
+- [redux-saga](https://hackernoon.com/moving-api-requests-to-redux-saga-21780f49cbc8)
 
 - [功能完成参考](https://github.com/brickspert/blog/issues/1#redux)
 
