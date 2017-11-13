@@ -10,7 +10,7 @@
 
 - [react-redux获取用户消息](#react-redux)
 
-- [react Vs saga](#reactvssaga)
+- [thunk Vs saga](#thunkvssaga)
 
 ### react-redux
 使用前得需要安装
