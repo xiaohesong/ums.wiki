@@ -10,7 +10,7 @@
 
 - [react-redux获取用户消息](#react-redux)
 
-- [thunk Vs saga](#thunkvssaga)
+- [thunk Vs saga](#thunk-saga)
 
 ### react-redux
 使用前得需要安装
@@ -209,7 +209,7 @@ action里的函数返回不是type,纠结症容易范, 想干掉.[想像这样�
 
 
 2017.11.13
-### thunk vs saga
+### thunk - saga
 背景: 刚开始学习前端以及react.之前粗略的对比了下`thunk`以及`saga`.发现`thunk`与`saga`总体差不多,对我来说都够用,再考虑到学习成本,我还是选择使用了thunk. 但是使用thunk重构几个模块之后发现登录流程很麻烦,需要`promise`或者`async/wait`的支持才可以很好的完成登录流程,我的解决办法是在回调里调用(尝试过`async/promis`不可以,里面的步骤比较繁琐),这个很low逼,我也很不喜欢,以后维护起来会很吃力,所以决定切换到saga.
 
 两者的对比,先从简单的获取数据说起(获取用户列表)
