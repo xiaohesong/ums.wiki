@@ -311,4 +311,5 @@ export default SiderDemo
 目前碰到的问题就是那么多,而且这个文章只适合一点点也不懂的朋友,还有很多东西需要去处理,比如生产模式,性能优化..,所以,还得一起继续学习.
 
 ### 相关链接
+- [github 源码](https://github.com/xiaohesong/custom_react)
 - [React and ES6 - Part 6, React and ES6 Workflow with Webpack](http://egorsmirnov.me/2016/04/11/react-and-es6-part6.html)
