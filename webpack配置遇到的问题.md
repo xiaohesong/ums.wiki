@@ -289,4 +289,20 @@ export default SiderDemo
 ### 问题
 怎么说呢,其实这些东西都是可以找到的,但是因为版本等原因,难免会碰到一些小问题,那么我今天就凯说这半天我碰到的两个问题.
 - `Cannot GET /`
+
 这个问题倒是还好,被我猜测到了,是没有运行起来,应该是说没有找到`index.html`文件,所以把服务器当前工作地址指向`index.html`坐在的文件夹下. 我们这里是在`public`文件夹下.
+
+- 页面空白
+
+页面空白,不显示`Hello Word`. 打开浏览器`console`发现是没有找到对应的`bundle.js`. 去`sources`里也没有对应的`js`文件.这个也有人碰到过,[看这个issue](https://github.com/webpack/webpack-dev-server/issues/645)
+所以,我们需要指定一下`publicPath`, 否则页面是找不到的.
+
+- `es6`语法报错
+
+出现`Module Build Faild`相关的错误.就是`es6`的语法错误.找了很久都不行,最后在一篇外文里看到了解决办法(最后会放上链接).加上`stage-0`的支持就好了.
+
+### 总结
+目前碰到的问题就是那么多,而且这个文章只适合一点点也不懂的朋友,还有很多东西需要去处理,比如生产模式,性能优化..,所以,还得一起继续学习.
+
+### 相关链接
+- [React and ES6 - Part 6, React and ES6 Workflow with Webpack](http://egorsmirnov.me/2016/04/11/react-and-es6-part6.html)
