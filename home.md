@@ -41,6 +41,7 @@ npm start
 
 - [webpack遇到的一些问题](https://github.com/xiaohesong/ums/wiki/webpack%E9%85%8D%E7%BD%AE%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98)
 
+- [词法作用域,闭包,this](https://github.com/xiaohesong/ums/wiki/%E9%9D%99%E6%80%81%E4%BD%9C%E7%94%A8%E5%9F%9F,%E9%97%AD%E5%8C%85,this%E7%9A%84%E5%8C%BA%E5%88%AB)
 ## Components
 
 - [components desc](https://github.com/xiaohesong/ums/wiki/Components)
