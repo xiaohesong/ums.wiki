@@ -1,0 +1,1 @@
+- [深入理解javascript的一些特性（静态作用域，this指针，闭包）](http://blog.csdn.net/msbls5/article/details/12967131)
