@@ -5,7 +5,7 @@
 5. [相关链接](#相关链接)
 
 最近这两天把`redux`切换到了`redux-saga`之后,就想学习学习`webpack`. 咋说呢,这个东西被大家说的神乎其神,所以在我的认知里还是蛮神秘的(新手的感觉而已,不喜勿喷).
-今天上午把webpack看了下,有个大致的方向,就想配一个简单的,可以本地开发运行的`react`(custom_react)应用.
+今天上午把webpack看了下,有个大致的方向,就想配一个简单的,可以本地开发运行的`react`([github custom_react](https://github.com/xiaohesong/custom_react))应用.
 
 ### 初始化项目文件
 - `package.json`
