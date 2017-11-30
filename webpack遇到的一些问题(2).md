@@ -35,6 +35,7 @@ export default function asyncComponent(importComponent) {
 2. `Home.js`
 
 ```javascript
+import React from 'react'
 const Home = () => {
   return (<h1>It's My Home</h1>)
 }
