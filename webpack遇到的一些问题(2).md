@@ -74,6 +74,8 @@ export default MyMenu
 ```
 
 预期的结果,这样应该是可以的.可是对于一些`es6`语法,`webpack`还是需要配置一番.所以碰到了问题.
+
+### 遇到的问题
 1. `Uncaught ReferenceError: regeneratorRuntime is not defined`
 
 解决方法: 引入`transform-runtime`. 
