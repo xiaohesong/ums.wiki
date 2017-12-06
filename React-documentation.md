@@ -15,3 +15,5 @@
 - [react-vue-angular](https://medium.com/unicorn-supplies/angular-vs-react-vs-vue-a-2017-comparison-c5c52d620176)
 
 - [性能优化](https://cdb.reacttraining.com/react-inline-functions-and-performance-bdff784f5578)
+
+- [Why Arrow Functions and bind in React’s Render are Problematic](https://medium.freecodecamp.org/why-arrow-functions-and-bind-in-reacts-render-are-problematic-f1c08b060e36)
