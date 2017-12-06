@@ -17,3 +17,5 @@
 - [性能优化](https://cdb.reacttraining.com/react-inline-functions-and-performance-bdff784f5578)
 
 - [Why Arrow Functions and bind in React’s Render are Problematic](https://medium.freecodecamp.org/why-arrow-functions-and-bind-in-reacts-render-are-problematic-f1c08b060e36)
+
+- [The secret to being a top developer is building things! Here’s a list of fun apps to build!-- 你可以当做是一个学习清单](https://medium.freecodecamp.org/the-secret-to-being-a-top-developer-is-building-things-heres-a-list-of-fun-apps-to-build-aac61ac0736c)
