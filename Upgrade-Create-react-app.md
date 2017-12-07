@@ -120,3 +120,6 @@ npm install --save react@^16.0.0 react-dom@^16.0.0
 
 那就等吧,过段时间再更新,是否会出兼容.
 ##### [升级参考](https://github.com/facebookincubator/create-react-app/issues/3196)
+
+
+## [react官方升级文档](https://reactjs.org/blog/2017/11/28/react-v16.2.0-fragment-support.html)
