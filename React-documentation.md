@@ -8,6 +8,7 @@
 
 ## DOM
 - [Diff](https://calendar.perfplanet.com/2013/diff/)
+- [Why Virtual DOM](https://hashnode.com/post/the-one-thing-that-no-one-properly-explains-about-react-why-virtual-dom-cisczhfj41bmssp53mvfwmgrq)
 
 ## Article
 - [react-vs-vue](https://medium.com/js-dojo/react-or-vue-which-javascript-ui-library-should-you-be-using-543a383608d)
