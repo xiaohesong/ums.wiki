@@ -89,7 +89,7 @@ server {
 
 
 #### 移除可读性源码
-1. `create-react-app`默认会携带源码(可读性的源码)。可以去除。
+- `create-react-app`默认会携带源码(可读性的源码)。可以去除。
 [gaearon-commented](https://github.com/facebook/create-react-app/issues/4226).安装下工具，删除`map`源码就好。
 ```shell
 npm install rimraf -D
@@ -103,3 +103,8 @@ npm install rimraf -D
 ```
 
 然后在`build`之后删除这个就好了`npm run postbuild`。
+
+- GENERATE_SOURCEMAP
+
+上面的方法引入了库，其实看脚手架源码，可以发现有一个变量的，[shouldMapSource config GENERATE_SOURCEMAP](https://github.com/facebook/create-react-app/blob/master/packages/react-scripts/template/README.md#advanced-configuration)
+直接配置文件里`GENERATE_SOURCEMAP=false`就可以了。
