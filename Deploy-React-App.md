@@ -86,3 +86,20 @@ server {
 ```
 部署build之后的[参考这里](https://www.peterbe.com/plog/how-to-deploy-a-create-react-app)
 很简单,找个服务器(`nginx`或者`apache`)去跑静态资源, 也可以放在cdn上面跑.
+
+
+#### 移除可读性源码
+1. `create-react-app`默认会携带源码(可读性的源码)。可以去除。
+[gaearon-commented](https://github.com/facebook/create-react-app/issues/4226).安装下工具，删除`map`源码就好。
+```shell
+npm install rimraf -D
+```
+
+```package.json
+"scripts": {
+...
+"postbuild": "rimraf build/**/*.map",
+}
+```
+
+然后在`build`之后删除这个就好了`npm run postbuild`。
