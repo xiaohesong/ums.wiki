@@ -2,10 +2,10 @@
 
 # 目录
 - [diff算法](diff算法)
-  - [不同类型的`Elements`](#不同类型的`Elements`)
-  - [同类型的DOMElements](#同类型的`DOMElements`)
-  - [递归Children](#递归Children)
-  - [Keys](#Keys)
+  - [不同类型的`Elements`](#不同类型的elements)
+  - [同类型的DOM Elements](#同类型的dom-elements)
+  - [递归Children](#递归children)
+  - [Keys](#keys)
   - [性能建议](#性能建议)
 
 ## diff算法
