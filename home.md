@@ -21,6 +21,8 @@ npm start
 
 - [Code splitting](https://github.com/xiaohesong/ums/wiki/code-splitting)
 
+- [react diff算法](https://github.com/xiaohesong/ums/wiki/diff%E7%AE%97%E6%B3%95)
+
 ## Document
 
 - [Document](https://github.com/xiaohesong/ums/wiki/React-documentation)
