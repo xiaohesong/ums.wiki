@@ -119,6 +119,7 @@ example2: 这个和`example1`差不多，他也是只会检查的`style`属性�
 2. `key`的值应该是稳定的，可预测，唯一的。 不稳定的`key`会导致组件实例和`DOM`节点被不必要的重新创建。甚至有可能丢失组件中的状态。这些对性能是一个挑战。
 
 ### [原文链接](https://reactjs.org/docs/reconciliation.html)
+### [拓展阅读](https://calendar.perfplanet.com/2013/diff/)
 
 为什么都已经有原文来，自己还看一遍写出来？
 
