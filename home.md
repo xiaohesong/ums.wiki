@@ -1,3 +1,5 @@
+## [Today I Learn](https://github.com/xiaohesong/TIL)
+
 ## Basic
 - [Environment](https://github.com/xiaohesong/ums/wiki/environment)
 
@@ -23,7 +25,7 @@ npm start
 
 - [react diff算法](https://github.com/xiaohesong/ums/wiki/diff%E7%AE%97%E6%B3%95)
 
-- [react setState用法](https://github.com/xiaohesong/ums/wiki/react%E4%B9%8B%60setState%60)
+- [react setState的用法](https://github.com/xiaohesong/ums/wiki/react%E4%B9%8B%60setState%60)
 
 ## Document
 
@@ -50,6 +52,14 @@ npm start
 - [webpack遇到的一些问题2](https://github.com/xiaohesong/ums/wiki/webpack%E9%81%87%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98(2))
 
 - [词法作用域,闭包,this](https://github.com/xiaohesong/ums/wiki/%E9%9D%99%E6%80%81%E4%BD%9C%E7%94%A8%E5%9F%9F,%E9%97%AD%E5%8C%85,this%E7%9A%84%E5%8C%BA%E5%88%AB)
+
 ## Components
 
 - [components desc](https://github.com/xiaohesong/ums/wiki/Components)
+
+- [react生命周期](https://github.com/xiaohesong/ums/wiki/life-cycle)
+
+## Tools
+
+- [redux-logger](https://github.com/evgenyrodionov/redux-logger)
+- [redux-immutable-state-invariant](https://github.com/leoasis/redux-immutable-state-invariant)
