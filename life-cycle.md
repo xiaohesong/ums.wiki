@@ -18,4 +18,7 @@
 
 > 值得注意的是，很多will生命周期将被废弃。
 
-本文[生命周期参考](https://medium.com/@baphemot/understanding-reactjs-component-life-cycle-823a640b3e8d)
+##### 链接
+- [模拟这些生命周期](https://reactarmory.com/guides/lifecycle-simulators)
+
+- 本文[生命周期参考](https://medium.com/@baphemot/understanding-reactjs-component-life-cycle-823a640b3e8d)
