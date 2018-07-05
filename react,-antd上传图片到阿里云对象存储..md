@@ -76,6 +76,7 @@ class Example extends React.Component{
     let reader = new FileReader();
     reader.readAsDataURL(file);
     reader.onloadend = () => {
+      // DRIVER_LICENSE_PATH 是自己定义的常量,对应oss的存储路径位置.
       UploadToOss(this, DRIVER_LICENSE_PATH, file).then(data => {
 	this.setState(({ imageList }) => ({
           imageList: [{
