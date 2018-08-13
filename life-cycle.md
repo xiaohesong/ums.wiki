@@ -10,7 +10,7 @@
 
 - ##### 组件自身state改变(this.setState)
 
-![](https://github.com/xiaohesong/ums/blob/master/assets/parent-change-child.png)
+![](https://github.com/xiaohesong/ums/blob/master/assets/change-by-self-state.png)
 
 - ##### 组件通过forceUpdate导致re-rendering 
 
