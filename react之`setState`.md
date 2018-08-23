@@ -76,6 +76,16 @@ componentDidMount(){
 
 这个是因为`react`在他自身的事件内去给你做批量处理，但是非`react`自身事件，无法进行批量处理，比如在一些异步事件中。
 
+`react17`中会有`unstable_batchedUpdates api`去处理。
+
+```js
+ReactDOM.unstable_batchedUpdates(() => {
+  this.setState({a: 1}); // 不重新渲染
+  this.setState({a: 2}); // 不重新渲染
+});
+```
+当结束`unstable_batchedUpdates`之后，会进行渲染。[具体参考](https://stackoverflow.com/questions/48563650/does-react-keep-the-order-for-state-updates)
+
 ### 总结
 
 1. `setState`操作,默认情况下是每次调用, 都会`re-render`一次,除非你手动`shouldComponentUpdate`为`false`.
