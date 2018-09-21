@@ -31,3 +31,5 @@
 
 - `getSnapshotBeforeUpdate`
   这个用的也是不多，只是在更新之前获取dom而已，比如一些聊天界面之类的。
+
+[其他具体细节可以参考官网](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
