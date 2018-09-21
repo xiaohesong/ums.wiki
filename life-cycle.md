@@ -32,4 +32,7 @@
 - `getSnapshotBeforeUpdate`
   这个用的也是不多，只是在更新之前获取dom而已，比如一些聊天界面之类的。
 
+- `componentDidUpdate `
+  更新之后调用这个方法，如果在里面进行`setState`需要进行条件判断，否则会死循环。另外，如果`scu`是`false`，那么这个组件不会被调用。
+
 [其他具体细节可以参考官网](https://reactjs.org/docs/react-component.html#the-component-lifecycle)
