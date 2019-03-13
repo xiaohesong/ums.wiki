@@ -17,6 +17,8 @@ npm start
 
 - [Basic Deploy](https://github.com/xiaohesong/ums/wiki/Deploy-React-App)
 
+- [接口规范](https://github.com/xiaohesong/ums/wiki/%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
+
 ## Advanced
 
 - [Ant-Design](https://github.com/xiaohesong/ums/wiki/How-To-Use-Ant-Design)
